@@ -32,6 +32,7 @@
 12. ss
 13. resilio
 14. BaiduNetdiskDownload
+15. C:\Users\wj\.cursor
 
 # Tools
 
